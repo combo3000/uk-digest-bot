@@ -1,6 +1,6 @@
 {
-  "last_sent": "2026-12-01",
-  "joke_queue_pos": 13,
+  "last_sent": "2026-12-02",
+  "joke_queue_pos": 14,
   "jokes": [
     "Why did the scarecrow win an award? Because he was outstandi",
     "Why don't scientists trust atoms? Because they make up every",
@@ -43,7 +43,8 @@
     "queue | A Roman legionnaire walks into a bar, holds up two fingers a",
     "queue | When's the best time to call your dentist? Tooth-hurty.",
     "queue | What do you call a fibbing cat? A lion.",
-    "queue | Did you know the first French fries weren't actually cooked "
+    "queue | Did you know the first French fries weren't actually cooked ",
+    "queue | Why didn’t the chef season his dish? He ran out of thyme."
   ],
   "facts": [
     "Ворони відомі своїм винятковим інтелектом та вражаючими зд",
@@ -84,7 +85,8 @@
     "Походження слова \"канікули\"",
     "Імунна пам'ять та транспорт крові",
     "Вплив Ель-Ніньо на погоду",
-    "Давні закони Месопотамії"
+    "Давні закони Месопотамії",
+    "Хімічна зброя та очищення води"
   ],
   "numbers": [
     "107 000 видів — Стільки видів тварин і рослин, згідно з новим дослідженням, ",
@@ -105,7 +107,8 @@
     "£4 млн — Саме на таку суму продав акції керівник M&S після того, як в",
     "$34 млрд — Фармацевтична компанія Eli Lilly витрачає цю колосальну суму",
     "Майже 80% — Саме стільки виборців взяли участь у виборах в Іспанії, що н",
-    "580 000 — Саме стільки повідомлень у ChatGPT проаналізувало дослідженн"
+    "580 000 — Саме стільки повідомлень у ChatGPT проаналізувало дослідженн",
+    "$20 млн — Саме таку суму витратили ШІ-агенти, купуючи товари для своїх"
   ],
   "bp_jokes": []
 }
