@@ -1,6 +1,6 @@
 {
-  "last_sent": "2026-12-02",
-  "joke_queue_pos": 14,
+  "last_sent": "2026-12-03",
+  "joke_queue_pos": 15,
   "jokes": [
     "Why did the scarecrow win an award? Because he was outstandi",
     "Why don't scientists trust atoms? Because they make up every",
@@ -44,7 +44,8 @@
     "queue | When's the best time to call your dentist? Tooth-hurty.",
     "queue | What do you call a fibbing cat? A lion.",
     "queue | Did you know the first French fries weren't actually cooked ",
-    "queue | Why didn’t the chef season his dish? He ran out of thyme."
+    "queue | Why didn’t the chef season his dish? He ran out of thyme.",
+    "queue | Getting paid to sleep would be my dream job."
   ],
   "facts": [
     "Ворони відомі своїм винятковим інтелектом та вражаючими зд",
@@ -86,7 +87,8 @@
     "Імунна пам'ять та транспорт крові",
     "Вплив Ель-Ніньо на погоду",
     "Давні закони Месопотамії",
-    "Хімічна зброя та очищення води"
+    "Хімічна зброя та очищення води",
+    "Нервова система кишківника людини"
   ],
   "numbers": [
     "107 000 видів — Стільки видів тварин і рослин, згідно з новим дослідженням, ",
@@ -108,7 +110,8 @@
     "$34 млрд — Фармацевтична компанія Eli Lilly витрачає цю колосальну суму",
     "Майже 80% — Саме стільки виборців взяли участь у виборах в Іспанії, що н",
     "580 000 — Саме стільки повідомлень у ChatGPT проаналізувало дослідженн",
-    "$20 млн — Саме таку суму витратили ШІ-агенти, купуючи товари для своїх"
+    "$20 млн — Саме таку суму витратили ШІ-агенти, купуючи товари для своїх",
+    "224 — Саме така кількість мігрантів, за побоюваннями влади Сенегал"
   ],
   "bp_jokes": []
 }
