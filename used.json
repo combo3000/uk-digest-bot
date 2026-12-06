@@ -1,6 +1,6 @@
 {
-  "last_sent": "2026-12-05",
-  "joke_queue_pos": 17,
+  "last_sent": "2026-12-06",
+  "joke_queue_pos": 18,
   "jokes": [
     "Why did the scarecrow win an award? Because he was outstandi",
     "Why don't scientists trust atoms? Because they make up every",
@@ -47,7 +47,8 @@
     "queue | Why didn’t the chef season his dish? He ran out of thyme.",
     "queue | Getting paid to sleep would be my dream job.",
     "queue | Why did the thief take a shower before robbing the bank? He ",
-    "queue | What do you call a cow in an earthquake?\nA milkshake."
+    "queue | What do you call a cow in an earthquake?\nA milkshake.",
+    "queue | Where do burgers go dancing? At the meatball."
   ],
   "facts": [
     "Ворони відомі своїм винятковим інтелектом та вражаючими зд",
@@ -92,7 +93,8 @@
     "Хімічна зброя та очищення води",
     "Нервова система кишківника людини",
     "Енергоспоживання та метаболізм людського мозку",
-    "Винахід паперових грошей у Китаї"
+    "Винахід паперових грошей у Китаї",
+    "Екстремальна витривалість тихоходів"
   ],
   "numbers": [
     "107 000 видів — Стільки видів тварин і рослин, згідно з новим дослідженням, ",
@@ -117,7 +119,8 @@
     "$20 млн — Саме таку суму витратили ШІ-агенти, купуючи товари для своїх",
     "224 — Саме така кількість мігрантів, за побоюваннями влади Сенегал",
     "29 млрд євро — Саме такої суми сягнули економічні збитки Франції внаслідок ",
-    "понад 250 разів — Саме стільки разів глава Nvidia Дженсен Хуанг відповів «не п"
+    "понад 250 разів — Саме стільки разів глава Nvidia Дженсен Хуанг відповів «не п",
+    "30% — Стільки знижки на перше замовлення та безплатну доставку про"
   ],
   "bp_jokes": []
 }
