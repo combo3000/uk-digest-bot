@@ -1,6 +1,6 @@
 {
-  "last_sent": "2026-12-08",
-  "joke_queue_pos": 20,
+  "last_sent": "2026-12-09",
+  "joke_queue_pos": 21,
   "jokes": [
     "Why did the scarecrow win an award? Because he was outstandi",
     "Why don't scientists trust atoms? Because they make up every",
@@ -50,7 +50,8 @@
     "queue | What do you call a cow in an earthquake?\nA milkshake.",
     "queue | Where do burgers go dancing? At the meatball.",
     "queue | Did you hear about the cheese factory that exploded in Franc",
-    "queue | Two nuns are riding their bicycles around the backstreets of"
+    "queue | Two nuns are riding their bicycles around the backstreets of",
+    "queue | What do you call someone who raises hens? A chicken tender."
   ],
   "facts": [
     "Ворони відомі своїм винятковим інтелектом та вражаючими зд",
@@ -98,7 +99,8 @@
     "Винахід паперових грошей у Китаї",
     "Екстремальна витривалість тихоходів",
     "Історія мореплавства та навігації",
-    "Міські острови тепла та клімат"
+    "Міські острови тепла та клімат",
+    "Космічний телескоп NASA імені Ненсі Грейс Роман"
   ],
   "numbers": [
     "107 000 видів — Стільки видів тварин і рослин, згідно з новим дослідженням, ",
@@ -126,7 +128,8 @@
     "понад 250 разів — Саме стільки разів глава Nvidia Дженсен Хуанг відповів «не п",
     "30% — Стільки знижки на перше замовлення та безплатну доставку про",
     "6 361 — Саме стільки озер і водно-болотних угідь уперше заталовували",
-    "150 — Саме стільки розслідувань іпотечного шахрайства змушене згор"
+    "150 — Саме стільки розслідувань іпотечного шахрайства змушене згор",
+    "635 мільйонів — Саме стільки людей у світі страждають від болю в попереку, п"
   ],
   "bp_jokes": []
 }
