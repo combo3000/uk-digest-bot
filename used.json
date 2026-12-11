@@ -1,6 +1,6 @@
 {
-  "last_sent": "2026-12-10",
-  "joke_queue_pos": 22,
+  "last_sent": "2026-12-11",
+  "joke_queue_pos": 23,
   "jokes": [
     "Why did the scarecrow win an award? Because he was outstandi",
     "Why don't scientists trust atoms? Because they make up every",
@@ -52,7 +52,8 @@
     "queue | Did you hear about the cheese factory that exploded in Franc",
     "queue | Two nuns are riding their bicycles around the backstreets of",
     "queue | What do you call someone who raises hens? A chicken tender.",
-    "queue | Dad: \"I was just listening to the radio on my way into town,"
+    "queue | Dad: \"I was just listening to the radio on my way into town,",
+    "queue | My boss calls me \"The computer.\" Not because of my calculati"
   ],
   "facts": [
     "Ворони відомі своїм винятковим інтелектом та вражаючими зд",
@@ -102,7 +103,8 @@
     "Історія мореплавства та навігації",
     "Міські острови тепла та клімат",
     "Космічний телескоп NASA імені Ненсі Грейс Роман",
-    "Мушлі каурі як перша валюта"
+    "Мушлі каурі як перша валюта",
+    "Старовинні інструменти та методи морської навігації"
   ],
   "numbers": [
     "107 000 видів — Стільки видів тварин і рослин, згідно з новим дослідженням, ",
@@ -132,7 +134,8 @@
     "6 361 — Саме стільки озер і водно-болотних угідь уперше заталовували",
     "150 — Саме стільки розслідувань іпотечного шахрайства змушене згор",
     "635 мільйонів — Саме стільки людей у світі страждають від болю в попереку, п",
-    "$500 млн — Саме у таку суму оцінюють вилучену партію прекурсорів для ви"
+    "$500 млн — Саме у таку суму оцінюють вилучену партію прекурсорів для ви",
+    "343 000 людей — Саме стільки безхатьків налічується у Франції згідно з остан"
   ],
   "bp_jokes": []
 }
