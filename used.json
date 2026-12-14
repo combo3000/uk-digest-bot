@@ -1,6 +1,6 @@
 {
-  "last_sent": "2026-12-13",
-  "joke_queue_pos": 25,
+  "last_sent": "2026-12-14",
+  "joke_queue_pos": 26,
   "jokes": [
     "Why did the scarecrow win an award? Because he was outstandi",
     "Why don't scientists trust atoms? Because they make up every",
@@ -55,7 +55,8 @@
     "queue | Dad: \"I was just listening to the radio on my way into town,",
     "queue | My boss calls me \"The computer.\" Not because of my calculati",
     "queue | What do you call a row of rabbits hopping away?\nA receding h",
-    "queue | How do celebrities keep cool? They have many fans."
+    "queue | How do celebrities keep cool? They have many fans.",
+    "queue | Why did the cowboy adopt a wiener dog? He wanted to get a lo"
   ],
   "facts": [
     "Ворони відомі своїм винятковим інтелектом та вражаючими зд",
@@ -108,7 +109,8 @@
     "Мушлі каурі як перша валюта",
     "Старовинні інструменти та методи морської навігації",
     "Хімічні властивості та значення азоту",
-    "Фундаментальна константа і швидкість світла"
+    "Фундаментальна константа і швидкість світла",
+    "Незвідані глибини та масштаби океану"
   ],
   "numbers": [
     "107 000 видів — Стільки видів тварин і рослин, згідно з новим дослідженням, ",
@@ -141,7 +143,8 @@
     "$500 млн — Саме у таку суму оцінюють вилучену партію прекурсорів для ви",
     "343 000 людей — Саме стільки безхатьків налічується у Франції згідно з остан",
     "2 °C — Минулий листопад став першим місяцем в історії спостережень,",
-    "117 років — Саме в такому віці померла британка Етель Катергем — найстар"
+    "117 років — Саме в такому віці померла британка Етель Катергем — найстар",
+    "31,5 мільйона — Саме стільки блендерів Nutribullet відкликає виробник після "
   ],
   "bp_jokes": []
 }
