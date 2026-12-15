@@ -1,6 +1,6 @@
 {
-  "last_sent": "2026-12-14",
-  "joke_queue_pos": 26,
+  "last_sent": "2026-12-15",
+  "joke_queue_pos": 27,
   "jokes": [
     "Why did the scarecrow win an award? Because he was outstandi",
     "Why don't scientists trust atoms? Because they make up every",
@@ -56,7 +56,8 @@
     "queue | My boss calls me \"The computer.\" Not because of my calculati",
     "queue | What do you call a row of rabbits hopping away?\nA receding h",
     "queue | How do celebrities keep cool? They have many fans.",
-    "queue | Why did the cowboy adopt a wiener dog? He wanted to get a lo"
+    "queue | Why did the cowboy adopt a wiener dog? He wanted to get a lo",
+    "queue | How do fish pay for groceries? With sand dollars."
   ],
   "facts": [
     "Ворони відомі своїм винятковим інтелектом та вражаючими зд",
@@ -110,7 +111,8 @@
     "Старовинні інструменти та методи морської навігації",
     "Хімічні властивості та значення азоту",
     "Фундаментальна константа і швидкість світла",
-    "Незвідані глибини та масштаби океану"
+    "Незвідані глибини та масштаби океану",
+    "Енергоспоживання та метаболізм людського мозку"
   ],
   "numbers": [
     "107 000 видів — Стільки видів тварин і рослин, згідно з новим дослідженням, ",
@@ -144,7 +146,8 @@
     "343 000 людей — Саме стільки безхатьків налічується у Франції згідно з остан",
     "2 °C — Минулий листопад став першим місяцем в історії спостережень,",
     "117 років — Саме в такому віці померла британка Етель Катергем — найстар",
-    "31,5 мільйона — Саме стільки блендерів Nutribullet відкликає виробник після "
+    "31,5 мільйона — Саме стільки блендерів Nutribullet відкликає виробник після ",
+    "$20 млн — Саме стільки спадщини отримає кожна з трьох дітей Воррена Ба"
   ],
   "bp_jokes": []
 }
