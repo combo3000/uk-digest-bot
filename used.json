@@ -1,6 +1,6 @@
 {
-  "last_sent": "2026-12-15",
-  "joke_queue_pos": 27,
+  "last_sent": "2026-12-16",
+  "joke_queue_pos": 28,
   "jokes": [
     "Why did the scarecrow win an award? Because he was outstandi",
     "Why don't scientists trust atoms? Because they make up every",
@@ -57,7 +57,8 @@
     "queue | What do you call a row of rabbits hopping away?\nA receding h",
     "queue | How do celebrities keep cool? They have many fans.",
     "queue | Why did the cowboy adopt a wiener dog? He wanted to get a lo",
-    "queue | How do fish pay for groceries? With sand dollars."
+    "queue | How do fish pay for groceries? With sand dollars.",
+    "queue | What kind of bird works on a construction site? A crane."
   ],
   "facts": [
     "Ворони відомі своїм винятковим інтелектом та вражаючими зд",
@@ -112,7 +113,8 @@
     "Хімічні властивості та значення азоту",
     "Фундаментальна константа і швидкість світла",
     "Незвідані глибини та масштаби океану",
-    "Енергоспоживання та метаболізм людського мозку"
+    "Енергоспоживання та метаболізм людського мозку",
+    "Вплив музики на мозок людини"
   ],
   "numbers": [
     "107 000 видів — Стільки видів тварин і рослин, згідно з новим дослідженням, ",
@@ -147,7 +149,8 @@
     "2 °C — Минулий листопад став першим місяцем в історії спостережень,",
     "117 років — Саме в такому віці померла британка Етель Катергем — найстар",
     "31,5 мільйона — Саме стільки блендерів Nutribullet відкликає виробник після ",
-    "$20 млн — Саме стільки спадщини отримає кожна з трьох дітей Воррена Ба"
+    "$20 млн — Саме стільки спадщини отримає кожна з трьох дітей Воррена Ба",
+    "237 000 — Саме стільки людей постраждали в Еквадорі через повені та зс"
   ],
   "bp_jokes": []
 }
