@@ -1,6 +1,6 @@
 {
-  "last_sent": "2026-12-17",
-  "joke_queue_pos": 29,
+  "last_sent": "2026-12-18",
+  "joke_queue_pos": 30,
   "jokes": [
     "Why did the scarecrow win an award? Because he was outstandi",
     "Why don't scientists trust atoms? Because they make up every",
@@ -59,7 +59,8 @@
     "queue | Why did the cowboy adopt a wiener dog? He wanted to get a lo",
     "queue | How do fish pay for groceries? With sand dollars.",
     "queue | What kind of bird works on a construction site? A crane.",
-    "queue | Why did the cow go to Hollywood? To be in the moo-vies."
+    "queue | Why did the cow go to Hollywood? To be in the moo-vies.",
+    "queue | Why do sweaters tend to hang out together? They’re pretty cl"
   ],
   "facts": [
     "Ворони відомі своїм винятковим інтелектом та вражаючими зд",
@@ -116,7 +117,8 @@
     "Незвідані глибини та масштаби океану",
     "Енергоспоживання та метаболізм людського мозку",
     "Вплив музики на мозок людини",
-    "Винахід паперових грошей"
+    "Винахід паперових грошей",
+    "Імунна пам'ять та захист організму"
   ],
   "numbers": [
     "107 000 видів — Стільки видів тварин і рослин, згідно з новим дослідженням, ",
@@ -153,7 +155,8 @@
     "31,5 мільйона — Саме стільки блендерів Nutribullet відкликає виробник після ",
     "$20 млн — Саме стільки спадщини отримає кожна з трьох дітей Воррена Ба",
     "237 000 — Саме стільки людей постраждали в Еквадорі через повені та зс",
-    "0°C — Саме за такої рекордної температури вперше зафіксовано надпр"
+    "0°C — Саме за такої рекордної температури вперше зафіксовано надпр",
+    "0,15% — Саме на стільки зріс чисельністю населення США за рік до лип"
   ],
   "bp_jokes": []
 }
