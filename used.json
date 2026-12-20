@@ -1,6 +1,6 @@
 {
-  "last_sent": "2026-12-19",
-  "joke_queue_pos": 31,
+  "last_sent": "2026-12-20",
+  "joke_queue_pos": 32,
   "jokes": [
     "Why did the scarecrow win an award? Because he was outstandi",
     "Why don't scientists trust atoms? Because they make up every",
@@ -61,7 +61,8 @@
     "queue | What kind of bird works on a construction site? A crane.",
     "queue | Why did the cow go to Hollywood? To be in the moo-vies.",
     "queue | Why do sweaters tend to hang out together? They’re pretty cl",
-    "queue | What does a painter do when he gets cold? Puts on another co"
+    "queue | What does a painter do when he gets cold? Puts on another co",
+    "queue | What do you call an unlucky sheep with no head and no legs?\n"
   ],
   "facts": [
     "Ворони відомі своїм винятковим інтелектом та вражаючими зд",
@@ -120,7 +121,8 @@
     "Вплив музики на мозок людини",
     "Винахід паперових грошей",
     "Імунна пам'ять та захист організму",
-    "Випадкові винаходи та помилки в кулінарії"
+    "Випадкові винаходи та помилки в кулінарії",
+    "Давні методи морської навігації"
   ],
   "numbers": [
     "107 000 видів — Стільки видів тварин і рослин, згідно з новим дослідженням, ",
@@ -159,7 +161,8 @@
     "237 000 — Саме стільки людей постраждали в Еквадорі через повені та зс",
     "0°C — Саме за такої рекордної температури вперше зафіксовано надпр",
     "0,15% — Саме на стільки зріс чисельністю населення США за рік до лип",
-    "3,5 мільйона — Стільки людей у Бразилії подолали межу бідності у 8 доларів "
+    "3,5 мільйона — Стільки людей у Бразилії подолали межу бідності у 8 доларів ",
+    "до рівня Німеччини — Саме стільки електроенергії можуть споживати європейські дат"
   ],
   "bp_jokes": []
 }
