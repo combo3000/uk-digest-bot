@@ -1,6 +1,6 @@
 {
-  "last_sent": "2026-12-20",
-  "joke_queue_pos": 32,
+  "last_sent": "2026-12-21",
+  "joke_queue_pos": 33,
   "jokes": [
     "Why did the scarecrow win an award? Because he was outstandi",
     "Why don't scientists trust atoms? Because they make up every",
@@ -62,7 +62,8 @@
     "queue | Why did the cow go to Hollywood? To be in the moo-vies.",
     "queue | Why do sweaters tend to hang out together? They’re pretty cl",
     "queue | What does a painter do when he gets cold? Puts on another co",
-    "queue | What do you call an unlucky sheep with no head and no legs?\n"
+    "queue | What do you call an unlucky sheep with no head and no legs?\n",
+    "queue | Did you hear about the man who cut off his left leg? He’s al"
   ],
   "facts": [
     "Ворони відомі своїм винятковим інтелектом та вражаючими зд",
@@ -122,7 +123,8 @@
     "Винахід паперових грошей",
     "Імунна пам'ять та захист організму",
     "Випадкові винаходи та помилки в кулінарії",
-    "Давні методи морської навігації"
+    "Давні методи морської навігації",
+    "Хімічні властивості та значення азоту"
   ],
   "numbers": [
     "107 000 видів — Стільки видів тварин і рослин, згідно з новим дослідженням, ",
@@ -162,7 +164,8 @@
     "0°C — Саме за такої рекордної температури вперше зафіксовано надпр",
     "0,15% — Саме на стільки зріс чисельністю населення США за рік до лип",
     "3,5 мільйона — Стільки людей у Бразилії подолали межу бідності у 8 доларів ",
-    "до рівня Німеччини — Саме стільки електроенергії можуть споживати європейські дат"
+    "до рівня Німеччини — Саме стільки електроенергії можуть споживати європейські дат",
+    "220 мільйонів євро — Саме таку суму викрали з французького банку Crédit Mutuel Ar"
   ],
   "bp_jokes": []
 }
