@@ -1,6 +1,6 @@
 {
-  "last_sent": "2026-12-22",
-  "joke_queue_pos": 34,
+  "last_sent": "2026-12-23",
+  "joke_queue_pos": 35,
   "jokes": [
     "Why did the scarecrow win an award? Because he was outstandi",
     "Why don't scientists trust atoms? Because they make up every",
@@ -64,7 +64,8 @@
     "queue | What does a painter do when he gets cold? Puts on another co",
     "queue | What do you call an unlucky sheep with no head and no legs?\n",
     "queue | Did you hear about the man who cut off his left leg? He’s al",
-    "queue | Despite the high cost of living, it remains popular."
+    "queue | Despite the high cost of living, it remains popular.",
+    "queue | What is red and extremely bad for your teeth?\nA flying brick"
   ],
   "facts": [
     "Ворони відомі своїм винятковим інтелектом та вражаючими зд",
@@ -126,7 +127,8 @@
     "Випадкові винаходи та помилки в кулінарії",
     "Давні методи морської навігації",
     "Хімічні властивості та значення азоту",
-    "Анатомічні особливості та дихання китів"
+    "Анатомічні особливості та дихання китів",
+    "Космічна павутина та структура Всесвіту"
   ],
   "numbers": [
     "107 000 видів — Стільки видів тварин і рослин, згідно з новим дослідженням, ",
@@ -168,7 +170,8 @@
     "3,5 мільйона — Стільки людей у Бразилії подолали межу бідності у 8 доларів ",
     "до рівня Німеччини — Саме стільки електроенергії можуть споживати європейські дат",
     "220 мільйонів євро — Саме таку суму викрали з французького банку Crédit Mutuel Ar",
-    "$20 млрд — Стільки акцій компанії SpaceX Ілон Маск передав до спеціальн"
+    "$20 млрд — Стільки акцій компанії SpaceX Ілон Маск передав до спеціальн",
+    "70 людей — Саме стільки людей опинилися в карантині у Швейцарії після т"
   ],
   "bp_jokes": []
 }
