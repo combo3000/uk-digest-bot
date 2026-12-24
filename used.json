@@ -1,6 +1,6 @@
 {
-  "last_sent": "2026-12-23",
-  "joke_queue_pos": 35,
+  "last_sent": "2026-12-24",
+  "joke_queue_pos": 36,
   "jokes": [
     "Why did the scarecrow win an award? Because he was outstandi",
     "Why don't scientists trust atoms? Because they make up every",
@@ -65,7 +65,8 @@
     "queue | What do you call an unlucky sheep with no head and no legs?\n",
     "queue | Did you hear about the man who cut off his left leg? He’s al",
     "queue | Despite the high cost of living, it remains popular.",
-    "queue | What is red and extremely bad for your teeth?\nA flying brick"
+    "queue | What is red and extremely bad for your teeth?\nA flying brick",
+    "queue | Where do elephants store luggage? In their trunk."
   ],
   "facts": [
     "Ворони відомі своїм винятковим інтелектом та вражаючими зд",
@@ -128,7 +129,8 @@
     "Давні методи морської навігації",
     "Хімічні властивості та значення азоту",
     "Анатомічні особливості та дихання китів",
-    "Космічна павутина та структура Всесвіту"
+    "Космічна павутина та структура Всесвіту",
+    "Склад крові та імунна система"
   ],
   "numbers": [
     "107 000 видів — Стільки видів тварин і рослин, згідно з новим дослідженням, ",
@@ -171,7 +173,8 @@
     "до рівня Німеччини — Саме стільки електроенергії можуть споживати європейські дат",
     "220 мільйонів євро — Саме таку суму викрали з французького банку Crédit Mutuel Ar",
     "$20 млрд — Стільки акцій компанії SpaceX Ілон Маск передав до спеціальн",
-    "70 людей — Саме стільки людей опинилися в карантині у Швейцарії після т"
+    "70 людей — Саме стільки людей опинилися в карантині у Швейцарії після т",
+    "£12,5 млн — Стільки коштів зібрала державна компанія Crown Estate Scotla"
   ],
   "bp_jokes": []
 }
