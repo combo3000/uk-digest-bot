@@ -1,6 +1,6 @@
 {
-  "last_sent": "2026-12-24",
-  "joke_queue_pos": 36,
+  "last_sent": "2026-12-25",
+  "joke_queue_pos": 37,
   "jokes": [
     "Why did the scarecrow win an award? Because he was outstandi",
     "Why don't scientists trust atoms? Because they make up every",
@@ -66,7 +66,8 @@
     "queue | Did you hear about the man who cut off his left leg? He’s al",
     "queue | Despite the high cost of living, it remains popular.",
     "queue | What is red and extremely bad for your teeth?\nA flying brick",
-    "queue | Where do elephants store luggage? In their trunk."
+    "queue | Where do elephants store luggage? In their trunk.",
+    "queue | Two hunters are in the woods when one of them collapses. His"
   ],
   "facts": [
     "Ворони відомі своїм винятковим інтелектом та вражаючими зд",
@@ -130,7 +131,8 @@
     "Хімічні властивості та значення азоту",
     "Анатомічні особливості та дихання китів",
     "Космічна павутина та структура Всесвіту",
-    "Склад крові та імунна система"
+    "Склад крові та імунна система",
+    "Винахід перших паперових грошей у Китаї"
   ],
   "numbers": [
     "107 000 видів — Стільки видів тварин і рослин, згідно з новим дослідженням, ",
@@ -174,7 +176,8 @@
     "220 мільйонів євро — Саме таку суму викрали з французького банку Crédit Mutuel Ar",
     "$20 млрд — Стільки акцій компанії SpaceX Ілон Маск передав до спеціальн",
     "70 людей — Саме стільки людей опинилися в карантині у Швейцарії після т",
-    "£12,5 млн — Стільки коштів зібрала державна компанія Crown Estate Scotla"
+    "£12,5 млн — Стільки коштів зібрала державна компанія Crown Estate Scotla",
+    "$5 — Ціни на дизельне паливо в США вперше за кілька місяців опуст"
   ],
   "bp_jokes": []
 }
