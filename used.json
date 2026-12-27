@@ -1,6 +1,6 @@
 {
-  "last_sent": "2026-12-26",
-  "joke_queue_pos": 38,
+  "last_sent": "2026-12-27",
+  "joke_queue_pos": 39,
   "jokes": [
     "Why did the scarecrow win an award? Because he was outstandi",
     "Why don't scientists trust atoms? Because they make up every",
@@ -68,7 +68,8 @@
     "queue | What is red and extremely bad for your teeth?\nA flying brick",
     "queue | Where do elephants store luggage? In their trunk.",
     "queue | Two hunters are in the woods when one of them collapses. His",
-    "queue | Did you hear about the octopus that held up a bank? It was a"
+    "queue | Did you hear about the octopus that held up a bank? It was a",
+    "queue | What do you call an owl that’s a magician?\nWho-dini."
   ],
   "facts": [
     "Ворони відомі своїм винятковим інтелектом та вражаючими зд",
@@ -134,7 +135,8 @@
     "Космічна павутина та структура Всесвіту",
     "Склад крові та імунна система",
     "Винахід перших паперових грошей у Китаї",
-    "Випадкові винаходи та наукові відкриття"
+    "Випадкові винаходи та наукові відкриття",
+    "Давні методи морської навігації"
   ],
   "numbers": [
     "107 000 видів — Стільки видів тварин і рослин, згідно з новим дослідженням, ",
@@ -180,7 +182,8 @@
     "70 людей — Саме стільки людей опинилися в карантині у Швейцарії після т",
     "£12,5 млн — Стільки коштів зібрала державна компанія Crown Estate Scotla",
     "$5 — Ціни на дизельне паливо в США вперше за кілька місяців опуст",
-    "111 000 — Саме стільки мігрантів із Гватемали примусово повернули на б"
+    "111 000 — Саме стільки мігрантів із Гватемали примусово повернули на б",
+    "120 хвилин — Саме такої максимальної довжини сягали черги для британських"
   ],
   "bp_jokes": []
 }
