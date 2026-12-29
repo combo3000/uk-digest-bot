@@ -1,6 +1,6 @@
 {
-  "last_sent": "2026-12-28",
-  "joke_queue_pos": 40,
+  "last_sent": "2026-12-29",
+  "joke_queue_pos": 41,
   "jokes": [
     "Why did the scarecrow win an award? Because he was outstandi",
     "Why don't scientists trust atoms? Because they make up every",
@@ -70,7 +70,8 @@
     "queue | Two hunters are in the woods when one of them collapses. His",
     "queue | Did you hear about the octopus that held up a bank? It was a",
     "queue | What do you call an owl that’s a magician?\nWho-dini.",
-    "queue | Why did the employee get fired from the keyboard factory? He"
+    "queue | Why did the employee get fired from the keyboard factory? He",
+    "queue | Why did the little strawberry cry? His mom was in a jam."
   ],
   "facts": [
     "Ворони відомі своїм винятковим інтелектом та вражаючими зд",
@@ -138,7 +139,8 @@
     "Винахід перших паперових грошей у Китаї",
     "Випадкові винаходи та наукові відкриття",
     "Давні методи морської навігації",
-    "Методи стародавньої морської навігації"
+    "Методи стародавньої морської навігації",
+    "Винахід першого механічного годинника"
   ],
   "numbers": [
     "107 000 видів — Стільки видів тварин і рослин, згідно з новим дослідженням, ",
@@ -186,7 +188,8 @@
     "$5 — Ціни на дизельне паливо в США вперше за кілька місяців опуст",
     "111 000 — Саме стільки мігрантів із Гватемали примусово повернули на б",
     "120 хвилин — Саме такої максимальної довжини сягали черги для британських",
-    "$100 млрд — Саме такий обсяг ринку ломбардних позик під заставу золота в"
+    "$100 млрд — Саме такий обсяг ринку ломбардних позик під заставу золота в",
+    "$136 млрд — Щонайменше стільки коштували глобальній економіці кліматичні"
   ],
   "bp_jokes": []
 }
