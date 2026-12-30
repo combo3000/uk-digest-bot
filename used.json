@@ -1,6 +1,6 @@
 {
-  "last_sent": "2026-12-29",
-  "joke_queue_pos": 41,
+  "last_sent": "2026-12-30",
+  "joke_queue_pos": 42,
   "jokes": [
     "Why did the scarecrow win an award? Because he was outstandi",
     "Why don't scientists trust atoms? Because they make up every",
@@ -71,7 +71,8 @@
     "queue | Did you hear about the octopus that held up a bank? It was a",
     "queue | What do you call an owl that’s a magician?\nWho-dini.",
     "queue | Why did the employee get fired from the keyboard factory? He",
-    "queue | Why did the little strawberry cry? His mom was in a jam."
+    "queue | Why did the little strawberry cry? His mom was in a jam.",
+    "queue | What do you call a teenager that refuses to grow up? Constan"
   ],
   "facts": [
     "Ворони відомі своїм винятковим інтелектом та вражаючими зд",
@@ -140,7 +141,8 @@
     "Випадкові винаходи та наукові відкриття",
     "Давні методи морської навігації",
     "Методи стародавньої морської навігації",
-    "Винахід першого механічного годинника"
+    "Винахід першого механічного годинника",
+    "Хімічні елементи та будова атома"
   ],
   "numbers": [
     "107 000 видів — Стільки видів тварин і рослин, згідно з новим дослідженням, ",
@@ -189,7 +191,8 @@
     "111 000 — Саме стільки мігрантів із Гватемали примусово повернули на б",
     "120 хвилин — Саме такої максимальної довжини сягали черги для британських",
     "$100 млрд — Саме такий обсяг ринку ломбардних позик під заставу золота в",
-    "$136 млрд — Щонайменше стільки коштували глобальній економіці кліматичні"
+    "$136 млрд — Щонайменше стільки коштували глобальній економіці кліматичні",
+    "$136 млрд — Саме стільки, за даними аналізу, кліматична криза коштувала "
   ],
   "bp_jokes": []
 }
