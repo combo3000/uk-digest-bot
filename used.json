@@ -1,6 +1,6 @@
 {
-  "last_sent": "2026-12-31",
-  "joke_queue_pos": 43,
+  "last_sent": "2027-01-01",
+  "joke_queue_pos": 44,
   "jokes": [
     "Why did the scarecrow win an award? Because he was outstandi",
     "Why don't scientists trust atoms? Because they make up every",
@@ -73,7 +73,8 @@
     "queue | Why did the employee get fired from the keyboard factory? He",
     "queue | Why did the little strawberry cry? His mom was in a jam.",
     "queue | What do you call a teenager that refuses to grow up? Constan",
-    "queue | \"How did you find out that doctor was fake?\"\n\"She had good h"
+    "queue | \"How did you find out that doctor was fake?\"\n\"She had good h",
+    "queue | Doctor: “You have high blood pressure and amnesia.”\nPatient:"
   ],
   "facts": [
     "Ворони відомі своїм винятковим інтелектом та вражаючими зд",
@@ -144,7 +145,8 @@
     "Методи стародавньої морської навігації",
     "Винахід першого механічного годинника",
     "Хімічні елементи та будова атома",
-    "Квантова фізика та взаємодія світла"
+    "Квантова фізика та взаємодія світла",
+    "Професії та работоргівля у Стародавньому Римі"
   ],
   "numbers": [
     "107 000 видів — Стільки видів тварин і рослин, згідно з новим дослідженням, ",
@@ -195,7 +197,8 @@
     "$100 млрд — Саме такий обсяг ринку ломбардних позик під заставу золота в",
     "$136 млрд — Щонайменше стільки коштували глобальній економіці кліматичні",
     "$136 млрд — Саме стільки, за даними аналізу, кліматична криза коштувала ",
-    "2 500 000 — Саме стільки автомобілів компанії Hyundai та Kia були змушен"
+    "2 500 000 — Саме стільки автомобілів компанії Hyundai та Kia були змушен",
+    "50% — Саме на стільки зросли зарплати провідних фахівців із кіберб"
   ],
   "bp_jokes": []
 }
