@@ -1,6 +1,6 @@
 {
-  "last_sent": "2027-01-01",
-  "joke_queue_pos": 44,
+  "last_sent": "2027-01-02",
+  "joke_queue_pos": 45,
   "jokes": [
     "Why did the scarecrow win an award? Because he was outstandi",
     "Why don't scientists trust atoms? Because they make up every",
@@ -74,7 +74,8 @@
     "queue | Why did the little strawberry cry? His mom was in a jam.",
     "queue | What do you call a teenager that refuses to grow up? Constan",
     "queue | \"How did you find out that doctor was fake?\"\n\"She had good h",
-    "queue | Doctor: “You have high blood pressure and amnesia.”\nPatient:"
+    "queue | Doctor: “You have high blood pressure and amnesia.”\nPatient:",
+    "queue | When is a door not a door? When it’s ajar."
   ],
   "facts": [
     "Ворони відомі своїм винятковим інтелектом та вражаючими зд",
@@ -146,7 +147,8 @@
     "Винахід першого механічного годинника",
     "Хімічні елементи та будова атома",
     "Квантова фізика та взаємодія світла",
-    "Професії та работоргівля у Стародавньому Римі"
+    "Професії та работоргівля у Стародавньому Римі",
+    "Історія середньовічної міської архітектури"
   ],
   "numbers": [
     "107 000 видів — Стільки видів тварин і рослин, згідно з новим дослідженням, ",
@@ -198,7 +200,8 @@
     "$136 млрд — Щонайменше стільки коштували глобальній економіці кліматичні",
     "$136 млрд — Саме стільки, за даними аналізу, кліматична криза коштувала ",
     "2 500 000 — Саме стільки автомобілів компанії Hyundai та Kia були змушен",
-    "50% — Саме на стільки зросли зарплати провідних фахівців із кіберб"
+    "50% — Саме на стільки зросли зарплати провідних фахівців із кіберб",
+    "10 000 пацієнтів — Стільки людей у Німеччині за рік отримали донорські тканини "
   ],
   "bp_jokes": []
 }
